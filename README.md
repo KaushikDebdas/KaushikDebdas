@@ -1,12 +1,10 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2563EB&height=220&section=header&text=Kaushik%20Debdas&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Quality%20Assurance%20Engineer&descSize=20&descAlignY=58&animation=fadeIn" alt="Kaushik Debdas" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:2563EB&height=220&section=header&text=Kaushik%20Debdas&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Quality%20Assurance%20Engineer&descSize=20&descAlignY=58&animation=twinkling" alt="Kaushik Debdas" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/KaushikDebdas">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=0F766E&center=true&vCenter=true&width=700&lines=Breaking+software+so+users+never+have+to;Test+Automation+with+Python+%2B+Playwright;Banking+%26+Financial+Domain+QA;Building+tools+that+make+QA+faster" alt="Typing animation" />
-  </a>
+  <b>🧪 Software QA Engineer</b> &nbsp;·&nbsp; <b>🤖 Test Automation (Python + Playwright)</b> &nbsp;·&nbsp; <b>🏦 Banking &amp; Financial Domain</b>
 </p>
 
 <p align="center">
@@ -49,31 +47,10 @@
     <td>Python · Playwright · AI-assisted test case generation</td>
   </tr>
   <tr>
-    <td>🛠️ <b>Side projects</b></td>
-    <td>Chrome extensions &amp; web tools that make QA work faster</td>
+    <td>💻 <b>Also</b></td>
+    <td>Web developer &amp; designer: Chrome extensions, web tools and clean, user-friendly interfaces that make QA work faster</td>
   </tr>
 </table>
-
-<br/>
-
-<!-- ============================== WORKFLOW ============================== -->
-<h2 align="center">🔄 How I Work</h2>
-
-```mermaid
-flowchart LR
-    A["📄 CR / SRS<br/>Requirement"] --> B["📝 Test Case<br/>Design"]
-    B --> C["🧪 Test<br/>Execution"]
-    C --> D["🐞 Bug<br/>Reporting"]
-    D --> E["🔁 Regression<br/>Testing"]
-    E --> F["🤖 Automation<br/>Python + Playwright"]
-
-    style A fill:#0F766E,color:#fff,stroke:#0F766E
-    style B fill:#0F766E,color:#fff,stroke:#0F766E
-    style C fill:#0F766E,color:#fff,stroke:#0F766E
-    style D fill:#2563EB,color:#fff,stroke:#2563EB
-    style E fill:#2563EB,color:#fff,stroke:#2563EB
-    style F fill:#2563EB,color:#fff,stroke:#2563EB
-```
 
 <br/>
 
@@ -125,8 +102,48 @@ flowchart LR
     <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" />
     <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" />
     <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
+    <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" />
+    <img src="https://img.shields.io/badge/Adobe_Acrobat-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white" />
   </p>
 </details>
+
+<br/>
+
+<!-- ============================== ROADMAP ============================== -->
+<h2 align="center">🗺️ Skills Roadmap</h2>
+
+<table align="center">
+  <tr>
+    <th align="center">✅ Hands-on</th>
+    <th align="center">🔄 Learning</th>
+    <th align="center">🔭 Exploring</th>
+  </tr>
+  <tr valign="top">
+    <td>
+      • Manual &amp; functional testing<br/>
+      • Test case design &amp; documentation<br/>
+      • Bug reporting (Jira)<br/>
+      • Regression, smoke &amp; sanity testing<br/>
+      • Azure DevOps Test Plans<br/>
+      • Banking / NBFI domain testing<br/>
+      • Web development (HTML, CSS, JS, PHP, Laravel)<br/>
+      • UI design (Figma, Canva)
+    </td>
+    <td>
+      • Python for test automation<br/>
+      • Playwright with Page Object Model<br/>
+      • CI with GitHub Actions
+    </td>
+    <td>
+      • AI-assisted test generation from CR docs<br/>
+      • Performance &amp; load testing (k6 / JMeter / Locust)<br/>
+      • API test automation<br/>
+      • AI agents in QA workflows
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Updated as I learn and ship.</sub></p>
 
 <br/>
 
