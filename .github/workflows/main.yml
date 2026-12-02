@@ -6,9 +6,10 @@ on:
     - cron: "0 0 * * *"
   # Manual run from the Actions tab
   workflow_dispatch:
-  # Also run when you push to main
+  # Also run when you push to the default branch (this repo uses master)
   push:
     branches:
+      - master
       - main
 
 permissions:
